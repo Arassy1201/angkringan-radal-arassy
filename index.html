@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warkop.Arassy — Portofolio Rafa Farassy Syandana Andimi</title>
+  <meta name="description" content="Portofolio pribadi Rafa Farassy Syandana Andimi (Arassy), siswa kelas 11 RPL SMKN 6 Jakarta. Fokus di musik, AI engineering, automation, dan mikrokontroler." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-cup">☕</div>
+      <p class="preloader-text" data-i18n="loader.text">Menyiapkan meja...</p>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Progress bar scroll -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand">
+      <span class="brand-cup" aria-hidden="true">☕</span>
+      <span class="brand-name">Warkop<span class="brand-dot">.</span>Arassy</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-i18n="nav.home">Beranda</a>
+      <a href="#about" class="nav-link" data-i18n="nav.about">Tentang</a>
+      <a href="#skills" class="nav-link" data-i18n="nav.skills">Skill</a>
+      <a href="#project" class="nav-link" data-i18n="nav.project">Karya</a>
+      <a href="#kontak" class="nav-link" data-i18n="nav.contact">Kontak</a>
+    </nav>
+
+    <div class="lang-switch" role="group" data-i18n-aria="aria.langGroup" aria-label="Pilih bahasa">
+      <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+      <span class="lang-divider" aria-hidden="true"></span>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" data-i18n-aria="aria.menu" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ===== HALAMAN 01 — BERANDA / HERO ===== -->
+    <section class="page hero" id="home">
+      <div class="hero-decor hero-decor--left" aria-hidden="true"></div>
+      <div class="hero-decor hero-decor--right" aria-hidden="true"></div>
+      <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="hero.eyebrow">Portofolio Pribadi • 2026</span></p>
+          <p class="hero-sapa" data-i18n="hero.sapa">Halo! Kenalin, aku...</p>
+          <h1 class="hero-title" data-i18n-html="hero.title">Rafa Farassy<br /><span>Syandana Andimi</span></h1>
+
+          <p class="type-line">
+            <span class="type-label" data-i18n="hero.typeLabel">Fokus di:</span>
+            <span id="typeText" class="type-text">Musik 🎵</span><span class="type-cursor" aria-hidden="true"></span>
+          </p>
+
+          <div class="hero-badges">
+            <span class="badge badge--green" data-i18n="hero.badge1">🎓 SMKN 6 Jakarta</span>
+            <span class="badge badge--red" data-i18n="hero.badge2">🤖 AI &amp; Automation</span>
+          </div>
+
+          <p class="hero-desc" data-i18n-html="hero.desc">
+            Anak RPL yang suka ngulik <strong>musik</strong>, <strong>AI engineering &amp; automation</strong>, dan <strong>mikrokontroler</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#skills" class="btn btn-primary"><span data-i18n="hero.btn1">Cek Skill</span> <span aria-hidden="true">→</span></a>
+            <a href="#project" class="btn btn-outline" data-i18n="hero.btn2">Lihat Karya</a>
+          </div>
+
+          <p class="hero-scroll" data-i18n="hero.scroll">↓ scroll ke bawah buat lanjut</p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="board">
+            <div class="board-head">
+              <span class="board-dot"></span><span class="board-dot"></span><span class="board-dot"></span>
+              <span class="board-title" data-i18n="board.title">MENU HARI INI</span>
+            </div>
+            <ul class="board-list">
+              <li><span data-i18n="board.item1">AI &amp; Automation</span><b>Rp. 11.000</b></li>
+              <li><span data-i18n="board.item2">Musik &amp; Orkestrasi</span><b>Rp. 10.000</b></li>
+              <li><span data-i18n="board.item3">Mikrokontroler</span><b>Rp. 12.000</b></li>
+              <li class="board-list--best"><span data-i18n="board.item4">Racikan Arassy</span><b>Rp. 0,-</b></li>
+            </ul>
+            <p class="board-foot" data-i18n="board.foot">"Dari warkop, untuk dunia." ✌</p>
+          </div>
+          <div class="steam steam--1">~</div>
+          <div class="steam steam--2">~</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE BERJALAN ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>☕ WARKOP.ARASSY</span>
+        <span>🎵 MUSIK</span>
+        <span>🤖 AI ENGINEERING</span>
+        <span>⚙️ AUTOMATION</span>
+        <span>🔌 MIKROKONTROLER</span>
+        <span>SMKN 6 JAKARTA</span>
+      </div>
+    </div>
+
+    <!-- ===== HALAMAN 02 — TENTANG ===== -->
+    <section class="page about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <div>
+            <p class="section-kicker" data-i18n="about.kicker">Tentang Aku</p>
+            <h2 class="section-title" data-i18n="about.title">Kenalan Singkat</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card about-card--story">
+            <div class="about-icon">☕</div>
+            <h3 data-i18n="about.storyTitle">Cerita Singkat</h3>
+            <p data-i18n="about.story1">
+              Aku Arassy, siswa kelas 11 RPL di SMKN 6 Jakarta. Sehari-hari aku lagi fokus ngulik AI engineering, automation, dan sistem mikrokontroler, sambil tetap aktif bikin musik dan aransemen orkestra.
+            </p>
+            <p data-i18n="about.story2">
+              Web ini jadi tempat buat nyimpen karya, eksperimen, sama catatan belajarku. Santai aja, silakan pilih menu dan lihat-lihat isinya.
+            </p>
+          </div>
+
+          <div class="about-card about-card--facts">
+            <h3 data-i18n="about.factsTitle">Biodata</h3>
+            <ul class="fact-list">
+              <li><span data-i18n="about.f1">Nama lengkap</span><strong>Rafa Farassy Syandana Andimi</strong></li>
+              <li><span data-i18n="about.f2">Sekolah</span><strong>SMKN 6 Jakarta</strong></li>
+              <li><span data-i18n="about.f3">Kelas / Jurusan</span><strong>11 RPL</strong></li>
+              <li><span data-i18n="about.f4">Domisili</span><strong data-i18n="about.f4v">Jakarta, Indonesia</strong></li>
+              <li><span data-i18n="about.f5">Fokus</span><strong data-i18n="about.f5v">Musik • AI &amp; Automation • Mikrokontroler</strong></li>
+              <li><span data-i18n="about.f6">Status</span><strong class="status" data-i18n="about.status">Terus belajar &amp; berkarya 🚀</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HALAMAN 03 — SKILL ===== -->
+    <section class="page skills" id="skills">
+      <div class="container">
+        <div class="section-heading section-heading--light">
+          <span class="section-number">02</span>
+          <div>
+            <p class="section-kicker" data-i18n="skills.kicker">Skill</p>
+            <h2 class="section-title" data-i18n="skills.title">Menu Keahlian</h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">Tiga bidang utama yang lagi terus aku ulik dan kembangin.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- ===== MUSIK ===== -->
+          <article class="skill-card skill-card--music">
+            <div class="skill-card-top">
+              <div class="skill-icon">🎵</div>
+              <span class="skill-tag" data-i18n="skills.music.tag">Musik</span>
+            </div>
+            <h3 data-i18n="skills.music.title">Seni &amp; Suara</h3>
+            <p class="skill-card-desc" data-i18n="skills.music.desc">Main piano, bikin aransemen orkestra, dan main bareng band.</p>
+            <ul class="skill-list">
+              <li><span data-i18n="skills.music.m1">Piano</span><i class="level level-4"><span class="level-fill"></span></i></li>
+              <li><span data-i18n="skills.music.m2">Orkestrasi</span><i class="level level-3"><span class="level-fill"></span></i></li>
+              <li><span data-i18n="skills.music.m3">Aransemen Musik</span><i class="level level-3"><span class="level-fill"></span></i></li>
+              <li><span data-i18n="skills.music.m4">Kolaborasi Band</span><i class="level level-3"><span class="level-fill"></span></i></li>
+            </ul>
+          </article>
+
+          <!-- ----- AI & AUTOMATION ----- -->
+          <article class="project-card project-card--code">
+            <div class="project-head">
+              <span class="project-icon">🤖</span>
+              <span class="project-tag" data-i18n="projects.code.tag">AI &amp; Code</span>
+            </div>
+            <h3 data-i18n="projects.code.title">AI &amp; Automation</h3>
+            <p class="project-desc" data-i18n="projects.code.desc">Project asisten AI, integrasi smart home, dan web yang kubangun.</p>
+
+            <ul class="project-list">
+              <li>
+                <span class="project-list-icon">🏠</span>
+                <div><strong data-i18n="projects.code.c1">IndriAI</strong><small data-i18n="projects.code.c1note">Asisten AI &amp; kontrol smart home ESP32</small></div>
+              </li>
+              <li>
+                <span class="project-list-icon">⚙️</span>
+                <div><strong data-i18n="projects.code.c2">Script Automation</strong><small data-i18n="projects.code.c2note">Python • Otomasi tugas harian</small></div>
+              </li>
+              <li>
+                <span class="project-list-icon">🌐</span>
+                <div><strong data-i18n="projects.code.c3">Warkop.Arassy</strong><small data-i18n="projects.code.c3note">Web portofolio • HTML, CSS, JS</small></div>
+              </li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="detail-btn" data-detail="code"><span data-i18n="projects.detailBtn">Lihat Detail</span> <span aria-hidden="true">↗</span></button>
+              <a href="#" class="project-link" data-contact="github"><span data-i18n="projects.code.link">Cek di GitHub</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- ----- MIKROKONTROLER ----- -->
+          <article class="project-card project-card--electric">
+            <div class="project-head">
+              <span class="project-icon">🔌</span>
+              <span class="project-tag" data-i18n="projects.electric.tag">Mikrokontroler</span>
+            </div>
+            <h3 data-i18n="projects.electric.title">Project Mikrokontroler</h3>
+            <p class="project-desc" data-i18n="projects.electric.desc">Sistem IoT, asisten berkendara, dan prototipe berbasis ESP32 &amp; Arduino.</p>
+
+            <ul class="project-list">
+              <li>
+                <span class="project-list-icon">🏍️</span>
+                <div><strong data-i18n="projects.electric.e1">NavMoto</strong><small data-i18n="projects.electric.e1note">ESP32 • Asisten berkendara pintar</small></div>
+              </li>
+              <li>
+                <span class="project-list-icon">💡</span>
+                <div><strong data-i18n="projects.electric.e2">Smart Home Node (IndriAI)</strong><small data-i18n="projects.electric.e2note">ESP32 • Kontrol perangkat rumah via AI</small></div>
+              </li>
+              <li>
+                <span class="project-list-icon">📡</span>
+                <div><strong data-i18n="projects.electric.e3">Prototipe Sensor &amp; Aktuator</strong><small data-i18n="projects.electric.e3note">Arduino &amp; ESP32 • Eksperimen IoT</small></div>
+              </li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="detail-btn" data-detail="electric"><span data-i18n="projects.detailBtn">Lihat Detail</span> <span aria-hidden="true">↗</span></button>
+              <a href="#" class="project-link" data-contact="github"><span data-i18n="projects.electric.link">Lihat dokumentasi</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="skills-next">
+          <p data-i18n="skills.nextP">Mau lihat hasilnya?</p>
+          <a href="#project" class="btn btn-primary"><span data-i18n="skills.nextBtn">Intip Karya</span> <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HALAMAN 04 — PROJECT / KARYA ===== -->
+    <section class="page projects" id="project">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <div>
+            <p class="section-kicker" data-i18n="projects.kicker">Project &amp; Karya</p>
+            <h2 class="section-title" data-i18n="projects.title">Hasil Karya</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">Kumpulan karya musik, project AI &amp; automation, serta eksperimen mikrokontroler.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- ----- MUSIK: audio player ----- -->
+          <article class="project-card project-card--music">
+            <div class="project-head">
+              <span class="project-icon">🎵</span>
+              <span class="project-tag" data-i18n="projects.music.tag">Musik</span>
+            </div>
+            <h3 data-i18n="projects.music.title">Pojok Musik</h3>
+            <p class="project-desc" data-i18n="projects.music.desc">Koleksi rekaman scoring film, tema musik, dan aransemen orkestra.</p>
+
+            <!-- Daftar lagu otomatis diisi dari musicTracks (script.js) -->
+            <div class="song-groups" id="songGroups"></div>
+            <p class="music-hint" data-i18n="music.hint">🎧 Klik lagunya buat muter di popup</p>
+
+            <div class="project-actions">
+              <button type="button" class="detail-btn" data-detail="music"><span data-i18n="projects.detailBtn">Lihat Detail</span> <span aria-hidden="true">↗</span></button>
+              <a href="#" class="project-link" data-contact="SoundCloud"><span data-i18n="projects.music.link">Dengerin di SoundCloud</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- ----- AI & AUTOMATION ----- -->
+          <article class="project-card project-card--code">
+            <div class="project-head">
+              <span class="project-icon">🤖</span>
+              <span class="project-tag" data-i18n="projects.code.tag">AI &amp; Code</span>
+            </div>
+            <h3 data-i18n="projects.code.title">AI &amp; Automation</h3>
+            <p class="project-desc" data-i18n="projects.code.desc">Project asisten AI, otomasi tugas, dan web yang kubangun.</p>
+
+            <ul class="project-list">
+              <li>
+                <span class="project-list-icon">🤖</span>
+                <div><strong data-i18n="projects.code.c1">IndriAI</strong><small data-i18n="projects.code.c1note">Web AI • Asisten virtual interaktif</small></div>
+              </li>
+              <li>
+                <span class="project-list-icon">⚙️</span>
+                <div><strong data-i18n="projects.code.c2">Script Automation</strong><small data-i18n="projects.code.c2note">Python • Otomasi tugas harian</small></div>
+              </li>
+              <li>
+                <span class="project-list-icon">🌐</span>
+                <div><strong data-i18n="projects.code.c3">Warkop.Arassy</strong><small data-i18n="projects.code.c3note">Web portofolio • HTML, CSS, JS</small></div>
+              </li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="detail-btn" data-detail="code"><span data-i18n="projects.detailBtn">Lihat Detail</span> <span aria-hidden="true">↗</span></button>
+              <a href="#" class="project-link" data-contact="github"><span data-i18n="projects.code.link">Cek di GitHub</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- ----- MIKROKONTROLER ----- -->
+          <article class="project-card project-card--electric">
+            <div class="project-head">
+              <span class="project-icon">🔌</span>
+              <span class="project-tag" data-i18n="projects.electric.tag">Mikrokontroler</span>
+            </div>
+            <h3 data-i18n="projects.electric.title">Eksperimen Mikrokontroler</h3>
+            <p class="project-desc" data-i18n="projects.electric.desc">Rangkaian Arduino, ESP32, dan prototipe otomasi kecil.</p>
+
+            <ul class="project-list">
+              <li>
+                <span class="project-list-icon">💡</span>
+                <div><strong data-i18n="projects.electric.e1">Otomasi Lampu &amp; Relay</strong><small data-i18n="projects.electric.e1note">Arduino &amp; sensor cahaya</small></div>
+              </li>
+              <li>
+                <span class="project-list-icon">🌡️</span>
+                <div><strong data-i18n="projects.electric.e2">Monitoring Sensor ESP32</strong><small data-i18n="projects.electric.e2note">Baca data suhu &amp; kelembapan</small></div>
+              </li>
+              <li>
+                <span class="project-list-icon">📡</span>
+                <div><strong data-i18n="projects.electric.e3">Sistem Deteksi Jarak</strong><small data-i18n="projects.electric.e3note">Sensor ultrasonik &amp; aktuator</small></div>
+              </li>
+            </ul>
+
+            <div class="project-actions">
+              <button type="button" class="detail-btn" data-detail="electric"><span data-i18n="projects.detailBtn">Lihat Detail</span> <span aria-hidden="true">↗</span></button>
+              <a href="#" class="project-link" data-contact="github"><span data-i18n="projects.electric.link">Lihat dokumentasi</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HALAMAN 05 — KONTAK ===== -->
+    <section class="page contact" id="kontak">
+      <div class="container contact-inner">
+        <div class="section-heading section-heading--light">
+          <span class="section-number">04</span>
+          <div>
+            <p class="section-kicker" data-i18n="contact.kicker">Kontak</p>
+            <h2 class="section-title" data-i18n="contact.title">Yuk Ngobrol!</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">Mau diskusi soal AI, musik, atau sekadar sapa? Langsung aja hubungi lewat jalur di bawah.</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <a href="#" class="contact-item" data-contact="email">
+            <span class="contact-icon">✉️</span>
+            <span><small data-i18n="contact.l1">Email</small><strong>arassy.syandanaandimi@gmail.com</strong></span>
+          </a>
+          <a href="#" class="contact-item" data-contact="wa">
+            <span class="contact-icon">💬</span>
+            <span><small data-i18n="contact.l5">WhatsApp</small><strong data-i18n="contact.v2">Chat lewat WA</strong></span>
+          </a>
+          <a href="#" class="contact-item" data-contact="gmail">
+            <span class="contact-icon">📨</span>
+            <span><small data-i18n="contact.l6">Gmail</small><strong data-i18n="contact.v3">Buka Gmail</strong></span>
+          </a>
+          <a href="#" class="contact-item" data-contact="instagram">
+            <span class="contact-icon">📷</span>
+            <span><small data-i18n="contact.l2">Instagram</small><strong>@arassyzencream</strong></span>
+          </a>
+          <a href="#" class="contact-item" data-contact="github">
+            <span class="contact-icon">💻</span>
+            <span><small data-i18n="contact.l3">GitHub</small><strong>github.com/arassy1201</strong></span>
+          </a>
+          <a href="#" class="contact-item" data-contact="SoundCloud">
+            <span class="contact-icon">🎵</span>
+            <span><small data-i18n="contact.l4">SoundCloud</small><strong>Rafa Farassy</strong></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.left">© 2026 Warkop.Arassy — Dibuat dengan 🎵 + 🤖 + 🔌</p>
+      <p data-i18n="footer.right">Rafa Farassy Syandana Andimi • SMKN 6 Jakarta • 11 RPL</p>
+    </div>
+  </footer>
+
+  <!-- ===== POPUP: SELAMAT DATANG ===== -->
+  <div class="modal-overlay" id="welcomeModal" aria-hidden="true">
+    <div class="modal welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+      <button type="button" class="modal-close" data-close-modal data-i18n-aria="aria.close" aria-label="Tutup">×</button>
+      <div class="welcome-cup" aria-hidden="true">☕</div>
+      <h2 class="modal-title" id="welcomeTitle" data-i18n="welcome.title">Mampir dulu di Warkop Arassy! ☕</h2>
+      <p class="modal-text" data-i18n="welcome.text">Duduk santai dulu. Di sini kamu bisa lihat karya musik, project AI &amp; automation, sampai eksperimen mikrokontrolerku.</p>
+      <button type="button" class="btn btn-primary welcome-cta" data-close-modal data-i18n="welcome.cta">Masuk &amp; Lihat Menu</button>
+      <p class="welcome-note" data-i18n="welcome.note">Popup ini cuma muncul sekali pas pertama mampir.</p>
+    </div>
+  </div>
+
+  <!-- ===== POPUP: PEMUTAR MUSIK ===== -->
+  <div class="modal-overlay" id="musicModal" aria-hidden="true">
+    <div class="modal music-modal" role="dialog" aria-modal="true" aria-labelledby="musicModalTitle">
+      <button type="button" class="modal-close" data-close-modal data-i18n-aria="aria.close" aria-label="Tutup">×</button>
+      <span class="detail-tag" id="musicModalCollection">Film</span>
+      <h2 class="modal-title" id="musicModalTitle">Judul Lagu</h2>
+      <p class="music-desc" id="musicModalDesc">Deskripsi lagu.</p>
+      <audio controls preload="none" id="musicPlayer" class="music-player"></audio>
+    </div>
+  </div>
+
+  <!-- ===== POPUP: DETAIL PROJECT ===== -->
+  <div class="modal-overlay" id="detailModal" aria-hidden="true">
+    <div class="modal detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <button type="button" class="modal-close" data-close-modal data-i18n-aria="aria.close" aria-label="Tutup">×</button>
+      <div class="detail-icon" id="detailIcon" aria-hidden="true">🎵</div>
+      <span class="detail-tag" id="detailTag">Musik</span>
+      <h2 class="modal-title" id="detailTitle">Pojok Musik</h2>
+      <div class="detail-body" id="detailBody"></div>
+      <div class="detail-actions" id="detailActions"></div>
+    </div>
+  </div>
+
+  <!-- ===== TOAST NOTIFIKASI ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-icon" id="toastIcon" aria-hidden="true">☕</span>
+    <span id="toastText">Membuka...</span>
+  </div>
+
+  <!-- Kanvas confetti -->
+  <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Tombol WhatsApp mengambang -->
+  <a class="float-wa" id="floatWa" href="#" target="_blank" rel="noopener" data-i18n-aria="aria.wa" aria-label="Chat WhatsApp">WA</a>
+
+  <!-- Tombol kembali ke atas -->
+  <button class="to-top" id="toTop" data-i18n-aria="aria.toTop" aria-label="Balik ke atas">↑</button>
+
+  <!-- Tombol nyalakan animasi -->
+  <button class="anim-toggle" id="animToggle" type="button" data-i18n="anim.on" data-i18n-aria="aria.animOn" aria-label="Nyalain animasi" hidden>🎬 Nyalain animasi</button>
+
+  <script src="script.js?v=8"></script>
+</body>
+</html>

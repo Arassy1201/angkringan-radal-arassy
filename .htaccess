@@ -1,0 +1,12 @@
+# MIME type untuk file audio (penting untuk FLAC di cPanel/Apache)
+AddType audio/mpeg .mp3
+AddType audio/flac .flac
+AddType audio/ogg .ogg
+AddType audio/wav .wav
+
+# Cache ringan khusus audio
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType audio/mpeg "access plus 1 month"
+  ExpiresByType audio/flac "access plus 1 month"
+</IfModule>

@@ -1,0 +1,46 @@
+FOLDER AUDIO — HASIL MUSIK RAFA
+================================
+
+Struktur sekarang (sudah otomatis terbaca website):
+
+  assets/audio/Film/        -> 2 lagu  (CHINESEE - MIX FINAL.flac, OFELL BARU.flac)
+  assets/audio/Larimasi/    -> 3 lagu  (adegan3.2.flac, adegan4.1.flac, synth1.1.flac)
+  assets/audio/Orchestra/   -> 2 lagu  (kampang.flac, TarotMP3.mp3)
+
+Semua lagu tampil sebagai daftar di kartu "Ruang Musik".
+Klik salah satu lagu -> muncul POPUP pemutar musik.
+
+CARA GANTI JUDUL & DESKRIPSI LAGU
+---------------------------------
+Buka script.js, cari array `musicTracks` (sekitar bagian "8b"), isi:
+
+  { collection: "Film",
+    file: "assets/audio/Film/CHINESEE - MIX FINAL.flac",
+    title: "Judul yang kamu mau",
+    desc: "Penjelasan lagu ini..." },
+
+Kalau title dikosongkan (""), website otomatis pakai nama file.
+Kalau desc dikosongkan, muncul tulisan "Belum ada deskripsi".
+
+CARA TAMBAH LAGU BARU
+---------------------
+1. Taruh file di salah satu folder (Film / Larimasi / Orchestra), atau buat folder baru.
+2. Tambah satu baris di array musicTracks:
+     { collection: "Film", file: "assets/audio/Film/namafile.flac", title: "", desc: "" },
+3. Simpan. Daftar lagu langsung bertambah otomatis.
+
+CARA HAPUS LAGU
+---------------
+Hapus barisnya dari array musicTracks. (File aslinya boleh tetap ada.)
+
+FORMAT FILE
+-----------
+- FLAC : Edge, Chrome, Firefox bisa. Safari/iOS lama belum tentu.
+- MP3  : hampir semua browser bisa.
+- Boleh campur dalam satu folder.
+
+Ukuran FLAC besar (lossless). Untuk web sebaiknya 16-bit / 44.1 kHz.
+Kalau mau lebih ringan, konversi ke MP3 192–320 kbps.
+
+Catatan cPanel: file .htaccess di folder utama sudah berisi MIME type
+audio/flac supaya FLAC diputar di browser, bukan malah ter-download.
